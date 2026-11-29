@@ -1,9 +1,10 @@
 import Link from 'next/link';
 import ProgramHeader from '@/components/ProgramHeader';
+import StemLabCostCalculator from '@/components/StemLabCostCalculator';
 
 export const metadata = {
-  title: "School STEM Lab & Innovation Lab Setup India",
-  description: "Set up a school STEM lab or innovation lab in India at 80% lower cost than robotics labs and ATLs, using local supplies and trained school teachers.",
+  title: "School STEM Lab Setup Cost in India | Innovation Lab",
+  description: "Compare standard robotics lab costs (₹21L to ₹46L+) vs Curioso (₹6L setup + ₹50k/mo for 2 yrs, optional after Year 2) for Indian schools.",
   keywords: [
     "innovation lab for schools in india",
     "stem lab setup cost in india",
@@ -173,14 +174,18 @@ export default function StemLabPage() {
         </div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 md:pb-24 space-y-12 md:space-y-16">
-          {/* 1. Cost Comparison Table */}
+          {/* 1. Direct Answer + Interactive Calculator + Cost Comparison Table */}
           <section className="py-8 md:py-14 bg-white rounded-2xl sm:rounded-[2.5rem] p-6 sm:p-10 shadow-xl border border-slate-200">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-space tracking-tight leading-tight mb-4">
               STEM Lab &amp; Innovation Lab Setup Cost Breakdown in India
             </h2>
-            <p className="text-sm sm:text-base text-slate-600 font-medium leading-relaxed max-w-3xl mb-8">
-              School directors usually see ₹10 Lakh to ₹25 Lakh vendor packages when budgeting a STEM lab, robotics lab, or tinkering lab. Buying everyday local supplies cuts that budget by over 80%.
-            </p>
+            <div className="border-l-4 border-slate-900 pl-4 py-1 mb-6 max-w-3xl">
+              <p className="text-sm sm:text-base text-slate-800 font-semibold leading-relaxed">
+                A standard Indian school robotics lab with kits, curriculum renewal, and a trainer costs ₹40 Lakh to ₹50 Lakh over 5 years. Curioso costs ₹18 Lakh net over 2 years (₹6L setup + ₹50k/month training), then ₹0 mandatory vendor fees.
+              </p>
+            </div>
+
+            <StemLabCostCalculator />
 
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse">

@@ -84,6 +84,8 @@ export default function RootLayout({
     "logo": "https://www.curioso.school/favicon.svg",
     "description": "Hands-on science and math classroom activities, low-cost school STEM and innovation lab setups, and multi-week engineering projects for K-12 schools in India.",
     "sameAs": [
+      "https://www.linkedin.com/company/curioso-school/",
+      "https://www.instagram.com/curioso.school/",
       "https://www.linkedin.com/in/jeeteshgulani/",
       "https://jeeteshgulani.substack.com"
     ],

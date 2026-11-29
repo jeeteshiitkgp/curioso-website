@@ -33,14 +33,16 @@ export async function generateMetadata({ params }) {
   const lessonUrl = `https://www.curioso.school/lessons/${lesson.id}`;
   const ogImage = lesson.image || '/images/lessons/bernoulli-airflow.jpg';
 
+  const seoTitle = `${lesson.title} (${lesson.grades})`;
+
   return {
-    title: lesson.title,
+    title: seoTitle,
     description: lesson.seoDescription,
     alternates: {
       canonical: lessonUrl,
     },
     openGraph: {
-      title: `${lesson.title} | Curioso`,
+      title: `${seoTitle} | Curioso`,
       description: lesson.seoDescription,
       url: lessonUrl,
       type: 'article',
@@ -175,6 +177,16 @@ export default async function LessonView({ params }) {
                   </div>
                 )}
               </div>
+
+              {/* Quick Answer Box (for Google & AI Search Snippets) */}
+              <section className="bg-white rounded-2xl p-5 sm:p-6 shadow-sm border-l-4 border-slate-900 border-y border-r border-slate-200">
+                <p className="text-[11px] font-bold uppercase tracking-widest text-slate-500 mb-1.5">
+                  Quick Answer ({lesson.timeRequired}, {lesson.grades})
+                </p>
+                <p className="text-sm sm:text-base text-slate-800 font-semibold leading-relaxed">
+                  {lesson.physics.whatHappens} {lesson.physics.mechanism}
+                </p>
+              </section>
 
               {/* Card 1: The Prediction Trap */}
               <section className="bg-white rounded-2xl p-6 sm:p-8 shadow-lg border-2 border-electric/30">

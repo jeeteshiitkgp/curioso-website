@@ -70,7 +70,7 @@ export default async function LessonView({ params }) {
     notFound();
   }
 
-  const isStoveDemo = lesson.safety.toLowerCase().includes('stove');
+  const isStoveDemo = /stove|flame|fire/i.test(lesson.safety);
   const fullImageUrl = `https://www.curioso.school${lesson.image || '/images/lessons/bernoulli-airflow.jpg'}`;
 
   const lessonSchema = {
@@ -108,7 +108,7 @@ export default async function LessonView({ params }) {
               href="/lessons"
               className="inline-flex items-center text-cyan hover:text-white transition-colors font-semibold text-xs sm:text-sm uppercase tracking-wider mb-5 sm:mb-6"
             >
-              <ArrowLeft className="w-3.5 h-3.5 mr-2" /> Back to All 11 Lessons
+              <ArrowLeft className="w-3.5 h-3.5 mr-2" /> Back to All {lessons.length} Lessons
             </Link>
 
             <div className="flex flex-wrap items-center gap-2 sm:gap-3 mb-4 sm:mb-5">
@@ -338,7 +338,7 @@ export default async function LessonView({ params }) {
                   href="/lessons"
                   className="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-slate-100 hover:bg-space hover:text-white text-space font-bold text-sm transition-colors shrink-0"
                 >
-                  All 11 Experiments
+                  All {lessons.length} Experiments
                 </Link>
               </section>
             </div>

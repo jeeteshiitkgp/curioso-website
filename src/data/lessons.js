@@ -1,5 +1,60 @@
 export const lessons = [
   {
+    id: "candle-under-glass-air-pressure",
+    title: "Candle Under a Glass: Why Water Really Rises",
+    seoDescription: "Invert a glass over a lit candle in water and see why water rises only after the flame dies. A 5-minute air pressure experiment busting the oxygen myth.",
+    category: "Air Pressure & Heat",
+    grades: "Grades 6 to 9",
+    timeRequired: "5 Minutes",
+    safety: "Teacher / Adult Flame Demo",
+    safetyNote: "Uses an open candle flame and matches. An adult or teacher should light the candle, keep loose paper and hair clear, and use a sturdy clear glass.",
+    boardFit: "CBSE Class 7 Heat & Class 8 Force and Pressure",
+    useCase: "5-minute myth-busting classroom opener or science exhibition demo",
+    hook: "Every school says the candle uses up oxygen and water fills the empty space. Watch the timing: water only shoots up after the flame dies. Why?",
+    image: "/images/lessons/candle-under-glass-pressure.jpg",
+    diagramImage: "/images/lessons/candle-under-glass-diagram.png",
+    reelUrl: "https://www.instagram.com/curioso.school/reel/DgmhVEjAFOu/",
+    materials: [
+      "1 shallow plate or tray filled with 1 to 2 cm of water (add a drop of food coloring if you want it easier to see)",
+      "1 candle (plus 2 extra candles for the 3-candle proof test)",
+      "1 clear, sturdy drinking glass",
+      "A matchbox or lighter"
+    ],
+    trap: {
+      question: "You cover a lit candle sitting in water with an inverted glass. Why does water shoot up inside the glass?",
+      options: [
+        "A) The flame used up 21% oxygen, leaving empty space for water to fill",
+        "B) The flame heated trapped air, and rapid cooling after it dies drops pressure so room air pushes water up",
+        "C) Candle smoke acts like a sponge and pulls water upward"
+      ],
+      commonWrongGuess: "Almost every textbook and student picks Option A without noticing the timing: water barely moves while the flame burns and only shoots up after the flame goes out."
+    },
+    steps: [
+      {
+        title: "Light and Cover Without Rushing",
+        detail: "Stand 1 candle upright in the center of a shallow tray of water, light it, and lower a clear inverted glass steadily over the flame until the rim rests underwater."
+      },
+      {
+        title: "Watch the Timing (Not Just the Water Height)",
+        detail: "Keep your eyes on the water line at the bottom of the glass while the flame burns, then watch what happens the exact second the flame flickers out."
+      },
+      {
+        title: "Break the Myth With 3 Candles",
+        detail: "Empty the tray, bundle 3 lit candles together under the exact same glass, and compare the water height. Even though the glass still starts with 21% oxygen, water climbs dramatically higher."
+      }
+    ],
+    physics: {
+      whatHappens: "While the candle burns, water at the base barely moves and a few air bubbles may even escape under the rim. The instant the flame dies, water surges noticeably up inside the glass.",
+      mechanism: "Burning wax turns oxygen into carbon dioxide and steam instead of empty space, while heating the trapped air so it expands. The moment the flame dies, that hot air cools and shrinks fast and steam condenses back to water, dropping air pressure inside. Outside room air presses down on the plate water and pushes it up into the glass.",
+      realWorldLink: "This same pressure drop from cooling gases explains why hot-washed glass jars seal tight with a pop as they cool, and how pressure differences drive suction cups, barometers, and sea breezes."
+    },
+    relatedArticle: null,
+    relatedProgram: {
+      href: "/programs/curiosity-classroom",
+      label: "See How Curiosity Classroom Runs in 45-Min Periods"
+    }
+  },
+  {
     id: "coins-in-brim-glass-surface-tension",
     title: "Coins in a Brim-Full Glass: Surface Tension",
     seoDescription: "Drop coins into a brim-full glass of water without spilling a drop. Run a 5-minute surface tension science experiment at home for Grades 5 to 8.",

@@ -59,6 +59,14 @@ function getPrimaryProgram(currentArticle) {
     };
   }
 
+  if (/\b(unified|integrated|interdisciplinary|silo|gustav|textbook)\b/.test(text)) {
+    return {
+      href: '/programs/unified-curriculum',
+      title: 'Unified Curriculum',
+      desc: 'Structured student workbooks and hands-on activities connecting science, math, social sciences, and reasoning around real problems.',
+    };
+  }
+
   if (/\b(robot|engine|project|build|hydraulic|bridge|lever|friction)\b/.test(text)) {
     return {
       href: '/programs/project-based-learning',
@@ -77,7 +85,7 @@ function getPrimaryProgram(currentArticle) {
 const HUB_LINKS = [
   { href: '/programs/stem-lab', label: 'School STEM Lab Setup' },
   { href: '/programs/curiosity-classroom', label: 'Curiosity Classroom' },
-  { href: '/programs/project-based-learning', label: 'Engineering Projects' },
+  { href: '/programs/unified-curriculum', label: 'Unified Curriculum' },
   { href: '/lessons', label: '11 No-Kit Experiments' },
 ];
 

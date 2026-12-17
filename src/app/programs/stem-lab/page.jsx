@@ -447,10 +447,10 @@ export default function StemLabPage() {
 
             <div className="mt-10 pt-8 border-t border-slate-200 flex flex-wrap gap-4 items-center justify-between">
               <Link
-                href="/programs/project-based-learning"
+                href="/programs/unified-curriculum"
                 className="text-sm sm:text-base font-bold text-indigo-700 hover:text-electric transition-colors"
               >
-                Next: Explore Multi-Week Project-Based Learning Builds &rarr;
+                Next: Explore the Unified Curriculum &rarr;
               </Link>
               <a
                 href="#contact"

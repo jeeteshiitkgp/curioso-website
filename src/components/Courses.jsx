@@ -17,11 +17,11 @@ export default function Courses() {
       desc: "A full school STEM lab at 80% lower cost using everyday local supplies.",
     },
     {
-      name: "Project-Based Learning",
-      href: "/programs/project-based-learning",
-      image: "/images/school/sticks-hands-landscape.jpg",
-      alt: "Students building wooden stick and rubber band frames on the floor",
-      desc: "Multi-week working engineering builds from raw materials, zero kits.",
+      name: "Unified Curriculum",
+      href: "/programs/unified-curriculum",
+      image: "/images/school/schwerer-gustav-thermite.jpg",
+      alt: "Illustration of the 1,300-ton Schwerer Gustav railway gun behind a hand holding aluminum and iron oxide powders",
+      desc: "Structured student workbooks and classroom activities connecting science, math, social sciences, and reasoning.",
     },
   ];
 

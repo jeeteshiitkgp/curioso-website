@@ -9,9 +9,9 @@ import Courses from '@/components/Courses'
 
 export const metadata = {
   title: {
-    absolute: "School STEM Lab, Math Lab & PBL in India | Curioso",
+    absolute: "STEM Lab, Math Lab & Unified Curriculum | Curioso",
   },
-  description: "Hands-on STEM labs, physical math labs, and project-based learning for CBSE, ICSE, IB, and IGCSE schools in India. 80% lower cost, zero plastic kits.",
+  description: "Hands-on STEM labs, classroom math labs, and an integrated unified curriculum for CBSE, ICSE, IB, and IGCSE schools in India. 80% lower cost.",
   alternates: {
     canonical: "https://www.curioso.school",
   },

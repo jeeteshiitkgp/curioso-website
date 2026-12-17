@@ -10,10 +10,10 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.curioso.school"),
   title: {
-    default: "School STEM Lab, Math Lab & PBL in India | Curioso",
+    default: "STEM Lab, Math Lab & Unified Curriculum | Curioso",
     template: "%s | Curioso"
   },
-  description: "Hands-on STEM labs, physical math labs, and project-based learning for CBSE, ICSE, IB, and IGCSE schools in India. 80% lower cost, zero plastic kits.",
+  description: "Hands-on STEM labs, classroom math labs, and an integrated unified curriculum for CBSE, ICSE, IB, and IGCSE schools in India. 80% lower cost.",
   keywords: [
     "school stem lab setup India",
     "innovation lab for schools India",
@@ -106,6 +106,8 @@ export default function RootLayout({
     "knowsAbout": [
       "School STEM Lab Setup",
       "School Innovation Lab Setup",
+      "Unified Curriculum",
+      "Integrated School Curriculum",
       "Project-Based Learning",
       "Activity-Based Learning",
       "Physical Math Lab",
@@ -162,8 +164,8 @@ export default function RootLayout({
                     </Link>
                   </li>
                   <li>
-                    <Link href="/programs/project-based-learning" className="hover:text-white transition-colors">
-                      Project-Based Learning
+                    <Link href="/programs/unified-curriculum" className="hover:text-white transition-colors">
+                      Unified Curriculum
                     </Link>
                   </li>
                   <li>

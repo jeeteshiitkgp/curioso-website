@@ -5,6 +5,7 @@ import OxoboraneWidget from './OxoboraneWidget';
 import TalhesinWidget from './TalhesinWidget';
 import SoftRobotWidget from './SoftRobotWidget';
 import DiscrepancyWidget from './DiscrepancyWidget';
+import StemLabCostCalculator from '@/components/StemLabCostCalculator';
 
 export default function InteractiveExplainer({ name }) {
   if (name === 'quantum-position-verification') {
@@ -25,6 +26,10 @@ export default function InteractiveExplainer({ name }) {
 
   if (name === 'math-fair-teams-discrepancy') {
     return <DiscrepancyWidget />;
+  }
+
+  if (name === 'stem-lab-cost-calculator') {
+    return <StemLabCostCalculator />;
   }
 
   return null;

@@ -3,14 +3,14 @@ import ProgramHeader from '@/components/ProgramHeader';
 import { programsList } from '@/data/programs';
 
 export const metadata = {
-  title: "School STEM Lab, Math Lab & PBL Programs",
-  description: "Explore three hands-on school programs from Curioso in India: Curiosity Classroom, low-cost STEM & innovation labs, and project-based learning.",
+  title: "School STEM Lab, Math Lab & Unified Curriculum",
+  description: "Three hands-on school programs from Curioso in India: Curiosity Classroom, low-cost STEM & innovation labs, and a structured Unified Curriculum.",
   alternates: {
     canonical: "https://www.curioso.school/programs",
   },
   openGraph: {
-    title: "School STEM Lab, Math Lab & PBL Programs | Curioso",
-    description: "Explore three hands-on school programs from Curioso in India: Curiosity Classroom, low-cost STEM & innovation labs, and project-based learning.",
+    title: "School STEM Lab, Math Lab & Unified Curriculum | Curioso",
+    description: "Three hands-on school programs from Curioso in India: Curiosity Classroom, low-cost STEM & innovation labs, and a structured Unified Curriculum.",
     url: "https://www.curioso.school/programs",
   },
 };
